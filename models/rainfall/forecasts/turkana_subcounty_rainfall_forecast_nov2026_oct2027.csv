@@ -1,0 +1,73 @@
+forecast_date,year,month,month_name,subcounty,predicted_rainfall_mm,model,historical_data_start,historical_data_end
+2026-11-01,2026,11,November,Loima,35.17604739888699,Seasonal Climatology,1981-01-01,2026-10-01
+2026-12-01,2026,12,December,Loima,14.20235105351013,Seasonal Climatology,1981-01-01,2026-10-01
+2027-01-01,2027,1,January,Loima,7.997568449570221,Seasonal Climatology,1981-01-01,2026-10-01
+2027-02-01,2027,2,February,Loima,17.867870739426213,Seasonal Climatology,1981-01-01,2026-10-01
+2027-03-01,2027,3,March,Loima,48.75239999512342,Seasonal Climatology,1981-01-01,2026-10-01
+2027-04-01,2027,4,April,Loima,71.14392423980728,Seasonal Climatology,1981-01-01,2026-10-01
+2027-05-01,2027,5,May,Loima,59.573920385824046,Seasonal Climatology,1981-01-01,2026-10-01
+2027-06-01,2027,6,June,Loima,31.152632171600064,Seasonal Climatology,1981-01-01,2026-10-01
+2027-07-01,2027,7,July,Loima,41.05141713118589,Seasonal Climatology,1981-01-01,2026-10-01
+2027-08-01,2027,8,August,Loima,27.855509345477902,Seasonal Climatology,1981-01-01,2026-10-01
+2027-09-01,2027,9,September,Loima,16.716314030510755,Seasonal Climatology,1981-01-01,2026-10-01
+2027-10-01,2027,10,October,Loima,32.94530347920836,Seasonal Climatology,1981-01-01,2026-10-01
+2026-11-01,2026,11,November,Turkana Central,27.743909378489718,Seasonal Climatology,1981-01-01,2026-10-01
+2026-12-01,2026,12,December,Turkana Central,14.70872961025539,Seasonal Climatology,1981-01-01,2026-10-01
+2027-01-01,2027,1,January,Turkana Central,8.271374104807558,Seasonal Climatology,1981-01-01,2026-10-01
+2027-02-01,2027,2,February,Turkana Central,12.555676517449696,Seasonal Climatology,1981-01-01,2026-10-01
+2027-03-01,2027,3,March,Turkana Central,38.767635689963264,Seasonal Climatology,1981-01-01,2026-10-01
+2027-04-01,2027,4,April,Turkana Central,59.314623318620185,Seasonal Climatology,1981-01-01,2026-10-01
+2027-05-01,2027,5,May,Turkana Central,39.775389380167944,Seasonal Climatology,1981-01-01,2026-10-01
+2027-06-01,2027,6,June,Turkana Central,12.02646084157802,Seasonal Climatology,1981-01-01,2026-10-01
+2027-07-01,2027,7,July,Turkana Central,17.50517841907293,Seasonal Climatology,1981-01-01,2026-10-01
+2027-08-01,2027,8,August,Turkana Central,8.459843448717853,Seasonal Climatology,1981-01-01,2026-10-01
+2027-09-01,2027,9,September,Turkana Central,4.85162241438247,Seasonal Climatology,1981-01-01,2026-10-01
+2027-10-01,2027,10,October,Turkana Central,19.8875044871666,Seasonal Climatology,1981-01-01,2026-10-01
+2026-11-01,2026,11,November,Turkana East,20.511932135745553,Seasonal Climatology,1981-01-01,2026-10-01
+2026-12-01,2026,12,December,Turkana East,27.390029421933583,Seasonal Climatology,1981-01-01,2026-10-01
+2027-01-01,2027,1,January,Turkana East,11.487778770341189,Seasonal Climatology,1981-01-01,2026-10-01
+2027-02-01,2027,2,February,Turkana East,19.342809672124826,Seasonal Climatology,1981-01-01,2026-10-01
+2027-03-01,2027,3,March,Turkana East,62.52737493664409,Seasonal Climatology,1981-01-01,2026-10-01
+2027-04-01,2027,4,April,Turkana East,69.07469947156868,Seasonal Climatology,1981-01-01,2026-10-01
+2027-05-01,2027,5,May,Turkana East,27.342741204297344,Seasonal Climatology,1981-01-01,2026-10-01
+2027-06-01,2027,6,June,Turkana East,25.747142538241587,Seasonal Climatology,1981-01-01,2026-10-01
+2027-07-01,2027,7,July,Turkana East,38.782905175036014,Seasonal Climatology,1981-01-01,2026-10-01
+2027-08-01,2027,8,August,Turkana East,28.30651536219904,Seasonal Climatology,1981-01-01,2026-10-01
+2027-09-01,2027,9,September,Turkana East,8.650978638474983,Seasonal Climatology,1981-01-01,2026-10-01
+2027-10-01,2027,10,October,Turkana East,14.836031264757159,Seasonal Climatology,1981-01-01,2026-10-01
+2026-11-01,2026,11,November,Turkana North,43.8237145788768,Seasonal Climatology,1981-01-01,2026-10-01
+2026-12-01,2026,12,December,Turkana North,26.6655270725748,Seasonal Climatology,1981-01-01,2026-10-01
+2027-01-01,2027,1,January,Turkana North,11.53873834078935,Seasonal Climatology,1981-01-01,2026-10-01
+2027-02-01,2027,2,February,Turkana North,23.415261420242068,Seasonal Climatology,1981-01-01,2026-10-01
+2027-03-01,2027,3,March,Turkana North,63.750256959294624,Seasonal Climatology,1981-01-01,2026-10-01
+2027-04-01,2027,4,April,Turkana North,76.34224878254916,Seasonal Climatology,1981-01-01,2026-10-01
+2027-05-01,2027,5,May,Turkana North,46.33058242165197,Seasonal Climatology,1981-01-01,2026-10-01
+2027-06-01,2027,6,June,Turkana North,17.83321811802897,Seasonal Climatology,1981-01-01,2026-10-01
+2027-07-01,2027,7,July,Turkana North,29.16007604842389,Seasonal Climatology,1981-01-01,2026-10-01
+2027-08-01,2027,8,August,Turkana North,20.850055538339294,Seasonal Climatology,1981-01-01,2026-10-01
+2027-09-01,2027,9,September,Turkana North,12.693238000979148,Seasonal Climatology,1981-01-01,2026-10-01
+2027-10-01,2027,10,October,Turkana North,23.80484404231907,Seasonal Climatology,1981-01-01,2026-10-01
+2026-11-01,2026,11,November,Turkana South,24.177467264198736,Seasonal Climatology,1981-01-01,2026-10-01
+2026-12-01,2026,12,December,Turkana South,17.396319178574384,Seasonal Climatology,1981-01-01,2026-10-01
+2027-01-01,2027,1,January,Turkana South,9.306320978048431,Seasonal Climatology,1981-01-01,2026-10-01
+2027-02-01,2027,2,February,Turkana South,17.430137895592644,Seasonal Climatology,1981-01-01,2026-10-01
+2027-03-01,2027,3,March,Turkana South,50.71907237101182,Seasonal Climatology,1981-01-01,2026-10-01
+2027-04-01,2027,4,April,Turkana South,68.53154720787833,Seasonal Climatology,1981-01-01,2026-10-01
+2027-05-01,2027,5,May,Turkana South,30.1427613293989,Seasonal Climatology,1981-01-01,2026-10-01
+2027-06-01,2027,6,June,Turkana South,19.308868815288573,Seasonal Climatology,1981-01-01,2026-10-01
+2027-07-01,2027,7,July,Turkana South,35.49411598990655,Seasonal Climatology,1981-01-01,2026-10-01
+2027-08-01,2027,8,August,Turkana South,23.73849677624215,Seasonal Climatology,1981-01-01,2026-10-01
+2027-09-01,2027,9,September,Turkana South,9.765420685632966,Seasonal Climatology,1981-01-01,2026-10-01
+2027-10-01,2027,10,October,Turkana South,15.97755870496768,Seasonal Climatology,1981-01-01,2026-10-01
+2026-11-01,2026,11,November,Turkana West,35.236308047330134,Seasonal Climatology,1981-01-01,2026-10-01
+2026-12-01,2026,12,December,Turkana West,21.625756383749785,Seasonal Climatology,1981-01-01,2026-10-01
+2027-01-01,2027,1,January,Turkana West,8.477840366064383,Seasonal Climatology,1981-01-01,2026-10-01
+2027-02-01,2027,2,February,Turkana West,17.821320403204723,Seasonal Climatology,1981-01-01,2026-10-01
+2027-03-01,2027,3,March,Turkana West,48.755613954328616,Seasonal Climatology,1981-01-01,2026-10-01
+2027-04-01,2027,4,April,Turkana West,66.41133286471705,Seasonal Climatology,1981-01-01,2026-10-01
+2027-05-01,2027,5,May,Turkana West,53.937140554632784,Seasonal Climatology,1981-01-01,2026-10-01
+2027-06-01,2027,6,June,Turkana West,39.18349987805466,Seasonal Climatology,1981-01-01,2026-10-01
+2027-07-01,2027,7,July,Turkana West,50.676814688783296,Seasonal Climatology,1981-01-01,2026-10-01
+2027-08-01,2027,8,August,Turkana West,38.61650570473039,Seasonal Climatology,1981-01-01,2026-10-01
+2027-09-01,2027,9,September,Turkana West,24.15690179061256,Seasonal Climatology,1981-01-01,2026-10-01
+2027-10-01,2027,10,October,Turkana West,30.265553158548215,Seasonal Climatology,1981-01-01,2026-10-01

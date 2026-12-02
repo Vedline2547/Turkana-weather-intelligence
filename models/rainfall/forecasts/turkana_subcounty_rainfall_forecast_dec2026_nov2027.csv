@@ -1,0 +1,73 @@
+date,year,month,subcounty,predicted_rainfall_mm,forecast_method,historical_data_cutoff
+2026-12-01,2026,12,Loima,14.2,Seasonal Climatology,2026-10-01
+2027-01-01,2027,1,Loima,8.0,Seasonal Climatology,2026-10-01
+2027-02-01,2027,2,Loima,17.87,Seasonal Climatology,2026-10-01
+2027-03-01,2027,3,Loima,48.75,Seasonal Climatology,2026-10-01
+2027-04-01,2027,4,Loima,71.14,Seasonal Climatology,2026-10-01
+2027-05-01,2027,5,Loima,59.57,Seasonal Climatology,2026-10-01
+2027-06-01,2027,6,Loima,31.15,Seasonal Climatology,2026-10-01
+2027-07-01,2027,7,Loima,41.05,Seasonal Climatology,2026-10-01
+2027-08-01,2027,8,Loima,27.86,Seasonal Climatology,2026-10-01
+2027-09-01,2027,9,Loima,16.72,Seasonal Climatology,2026-10-01
+2027-10-01,2027,10,Loima,32.95,Seasonal Climatology,2026-10-01
+2027-11-01,2027,11,Loima,35.18,Seasonal Climatology,2026-10-01
+2026-12-01,2026,12,Turkana Central,14.71,Seasonal Climatology,2026-10-01
+2027-01-01,2027,1,Turkana Central,8.27,Seasonal Climatology,2026-10-01
+2027-02-01,2027,2,Turkana Central,12.56,Seasonal Climatology,2026-10-01
+2027-03-01,2027,3,Turkana Central,38.77,Seasonal Climatology,2026-10-01
+2027-04-01,2027,4,Turkana Central,59.31,Seasonal Climatology,2026-10-01
+2027-05-01,2027,5,Turkana Central,39.78,Seasonal Climatology,2026-10-01
+2027-06-01,2027,6,Turkana Central,12.03,Seasonal Climatology,2026-10-01
+2027-07-01,2027,7,Turkana Central,17.51,Seasonal Climatology,2026-10-01
+2027-08-01,2027,8,Turkana Central,8.46,Seasonal Climatology,2026-10-01
+2027-09-01,2027,9,Turkana Central,4.85,Seasonal Climatology,2026-10-01
+2027-10-01,2027,10,Turkana Central,19.89,Seasonal Climatology,2026-10-01
+2027-11-01,2027,11,Turkana Central,27.74,Seasonal Climatology,2026-10-01
+2026-12-01,2026,12,Turkana East,27.39,Seasonal Climatology,2026-10-01
+2027-01-01,2027,1,Turkana East,11.49,Seasonal Climatology,2026-10-01
+2027-02-01,2027,2,Turkana East,19.34,Seasonal Climatology,2026-10-01
+2027-03-01,2027,3,Turkana East,62.53,Seasonal Climatology,2026-10-01
+2027-04-01,2027,4,Turkana East,69.07,Seasonal Climatology,2026-10-01
+2027-05-01,2027,5,Turkana East,27.34,Seasonal Climatology,2026-10-01
+2027-06-01,2027,6,Turkana East,25.75,Seasonal Climatology,2026-10-01
+2027-07-01,2027,7,Turkana East,38.78,Seasonal Climatology,2026-10-01
+2027-08-01,2027,8,Turkana East,28.31,Seasonal Climatology,2026-10-01
+2027-09-01,2027,9,Turkana East,8.65,Seasonal Climatology,2026-10-01
+2027-10-01,2027,10,Turkana East,14.84,Seasonal Climatology,2026-10-01
+2027-11-01,2027,11,Turkana East,20.51,Seasonal Climatology,2026-10-01
+2026-12-01,2026,12,Turkana North,26.67,Seasonal Climatology,2026-10-01
+2027-01-01,2027,1,Turkana North,11.54,Seasonal Climatology,2026-10-01
+2027-02-01,2027,2,Turkana North,23.42,Seasonal Climatology,2026-10-01
+2027-03-01,2027,3,Turkana North,63.75,Seasonal Climatology,2026-10-01
+2027-04-01,2027,4,Turkana North,76.34,Seasonal Climatology,2026-10-01
+2027-05-01,2027,5,Turkana North,46.33,Seasonal Climatology,2026-10-01
+2027-06-01,2027,6,Turkana North,17.83,Seasonal Climatology,2026-10-01
+2027-07-01,2027,7,Turkana North,29.16,Seasonal Climatology,2026-10-01
+2027-08-01,2027,8,Turkana North,20.85,Seasonal Climatology,2026-10-01
+2027-09-01,2027,9,Turkana North,12.69,Seasonal Climatology,2026-10-01
+2027-10-01,2027,10,Turkana North,23.8,Seasonal Climatology,2026-10-01
+2027-11-01,2027,11,Turkana North,43.82,Seasonal Climatology,2026-10-01
+2026-12-01,2026,12,Turkana South,17.4,Seasonal Climatology,2026-10-01
+2027-01-01,2027,1,Turkana South,9.31,Seasonal Climatology,2026-10-01
+2027-02-01,2027,2,Turkana South,17.43,Seasonal Climatology,2026-10-01
+2027-03-01,2027,3,Turkana South,50.72,Seasonal Climatology,2026-10-01
+2027-04-01,2027,4,Turkana South,68.53,Seasonal Climatology,2026-10-01
+2027-05-01,2027,5,Turkana South,30.14,Seasonal Climatology,2026-10-01
+2027-06-01,2027,6,Turkana South,19.31,Seasonal Climatology,2026-10-01
+2027-07-01,2027,7,Turkana South,35.49,Seasonal Climatology,2026-10-01
+2027-08-01,2027,8,Turkana South,23.74,Seasonal Climatology,2026-10-01
+2027-09-01,2027,9,Turkana South,9.77,Seasonal Climatology,2026-10-01
+2027-10-01,2027,10,Turkana South,15.98,Seasonal Climatology,2026-10-01
+2027-11-01,2027,11,Turkana South,24.18,Seasonal Climatology,2026-10-01
+2026-12-01,2026,12,Turkana West,21.63,Seasonal Climatology,2026-10-01
+2027-01-01,2027,1,Turkana West,8.48,Seasonal Climatology,2026-10-01
+2027-02-01,2027,2,Turkana West,17.82,Seasonal Climatology,2026-10-01
+2027-03-01,2027,3,Turkana West,48.76,Seasonal Climatology,2026-10-01
+2027-04-01,2027,4,Turkana West,66.41,Seasonal Climatology,2026-10-01
+2027-05-01,2027,5,Turkana West,53.94,Seasonal Climatology,2026-10-01
+2027-06-01,2027,6,Turkana West,39.18,Seasonal Climatology,2026-10-01
+2027-07-01,2027,7,Turkana West,50.68,Seasonal Climatology,2026-10-01
+2027-08-01,2027,8,Turkana West,38.62,Seasonal Climatology,2026-10-01
+2027-09-01,2027,9,Turkana West,24.16,Seasonal Climatology,2026-10-01
+2027-10-01,2027,10,Turkana West,30.27,Seasonal Climatology,2026-10-01
+2027-11-01,2027,11,Turkana West,35.24,Seasonal Climatology,2026-10-01

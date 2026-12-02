@@ -1,0 +1,513 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Turkana Weather Intelligence</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="{{ url_for('static', filename='css/style.css') }}">
+    <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css">
+</head>
+
+<body>
+
+<div class="app-layout">
+
+    <aside class="sidebar">
+
+        <div class="brand">
+            <div class="brand-icon">T</div>
+            <div>
+                <h2>Turkana</h2>
+                <span>WEATHER INTELLIGENCE</span>
+            </div>
+        </div>
+
+        <div class="nav-label">WORKSPACE</div>
+
+        <nav>
+            <a href="#overview" class="nav-link active">▦ Overview</a>
+            <a href="#map-section" class="nav-link">⌖ Rainfall Map</a>
+            <a href="#historical-section" class="nav-link">◷ Historical Data</a>
+            <a href="#comparison-section" class="nav-link">▥ Sub-county Analysis</a>
+            <a href="#forecast-section" class="nav-link">↗ Forecasts</a>
+            <a href="#reports-section" class="nav-link">⇩ Download Reports</a>
+            <a href="#assistant-section" class="nav-link">✦ Climate Assistant</a>
+        </nav>
+
+        <div class="sidebar-bottom">
+            <div class="status-indicator"></div>
+            <span>Data system operational</span>
+            <p>CHIRPS Rainfall Data</p>
+        </div>
+
+    </aside>
+
+    <main class="main-content">
+
+        <header class="topbar">
+            <div>
+                <div class="breadcrumb">Workspace / Overview</div>
+                <h1>Weather Intelligence Dashboard</h1>
+                <p>Rainfall monitoring and forecasting across Turkana County</p>
+            </div>
+
+            <div class="topbar-right">
+                <span class="live-status">● System Online</span>
+                <div class="profile-icon">TI</div>
+            </div>
+        </header>
+
+        <!-- COUNTY OVERVIEW -->
+
+        <section id="overview" class="dashboard-section">
+
+            <div class="section-heading">
+                <div>
+                    <h2>County Overview</h2>
+                    <p>Historical rainfall insights and forecast intelligence</p>
+                </div>
+
+                <select id="subcounty-filter" class="filter-select">
+                    <option value="All">All Sub-counties</option>
+                    <option value="Loima">Loima</option>
+                    <option value="Turkana Central">Turkana Central</option>
+                    <option value="Turkana East">Turkana East</option>
+                    <option value="Turkana North">Turkana North</option>
+                    <option value="Turkana South">Turkana South</option>
+                    <option value="Turkana West">Turkana West</option>
+                </select>
+            </div>
+
+            <div class="kpi-grid">
+
+                <div class="kpi-card">
+                    <div class="kpi-top">
+                        <span>Historical Average</span>
+                        <span class="kpi-icon">◷</span>
+                    </div>
+                    <h2 id="average-rainfall">--</h2>
+                    <p>Monthly rainfall (mm)</p>
+                </div>
+
+                <div class="kpi-card">
+                    <div class="kpi-top">
+                        <span>Wettest Sub-county</span>
+                        <span class="kpi-icon">↗</span>
+                    </div>
+                    <h2 id="wettest-subcounty">--</h2>
+                    <p>Historical average rainfall</p>
+                </div>
+
+                <div class="kpi-card">
+                    <div class="kpi-top">
+                        <span>Driest Sub-county</span>
+                        <span class="kpi-icon">☀</span>
+                    </div>
+                    <h2 id="driest-subcounty">--</h2>
+                    <p>Historical average rainfall</p>
+                </div>
+
+                <div class="kpi-card">
+                    <div class="kpi-top">
+                        <span>Forecast Coverage</span>
+                        <span class="kpi-icon">▤</span>
+                    </div>
+                    <h2>12 Months</h2>
+                    <p>December 2026 – November 2027</p>
+                </div>
+
+            </div>
+
+        </section>
+
+        <!-- RAINFALL MAP -->
+
+        <section id="map-section" class="dashboard-section">
+
+            <div class="section-heading">
+                <div>
+                    <h2>Turkana Rainfall Distribution</h2>
+                    <p>Explore rainfall patterns across the six sub-counties</p>
+                </div>
+
+                <select id="map-mode" class="filter-select">
+                    <option value="historical">Historical Average</option>
+                    <option value="forecast">Forecast Average</option>
+                </select>
+            </div>
+
+            <div class="map-card">
+                <div id="turkana-map"></div>
+
+                <div class="map-legend">
+                    <strong>Rainfall (mm)</strong>
+                    <div class="legend-gradient"></div>
+                    <div class="legend-labels">
+                        <span>Low</span>
+                        <span>High</span>
+                    </div>
+                </div>
+            </div>
+
+        </section>
+
+        <!-- HISTORICAL RAINFALL -->
+
+        <section id="historical-section" class="dashboard-section">
+
+            <div class="section-heading">
+                <div>
+                    <h2>Historical Rainfall Trends</h2>
+                    <p>Monthly rainfall patterns from 1981 to October 2026</p>
+                </div>
+            </div>
+
+            <div class="chart-card">
+                <div id="historical-chart" class="chart-container"></div>
+            </div>
+
+        </section>
+
+        <!-- SUB-COUNTY COMPARISON -->
+
+        <section id="comparison-section" class="dashboard-section">
+
+            <div class="section-heading">
+                <div>
+                    <h2>Sub-county Comparison</h2>
+                    <p>Compare long-term rainfall averages across Turkana</p>
+                </div>
+            </div>
+
+            <div class="chart-card">
+                <div id="comparison-chart" class="chart-container"></div>
+            </div>
+
+        </section>
+
+        <!-- FORECAST SECTION -->
+
+        <section id="forecast-section" class="dashboard-section">
+
+            <div class="section-heading">
+                <div>
+                    <h2>Rainfall Forecast Intelligence</h2>
+                    <p>Explore monthly rainfall estimates from December 2026 to November 2027</p>
+                </div>
+
+                <div class="filter-group">
+                    <label for="forecast-month-filter">Select forecast month</label>
+
+                    <select id="forecast-month-filter" class="filter-select">
+                        <option value="2026-12-01">December 2026</option>
+                        <option value="2027-01-01">January 2027</option>
+                        <option value="2027-02-01">February 2027</option>
+                        <option value="2027-03-01">March 2027</option>
+                        <option value="2027-04-01">April 2027</option>
+                        <option value="2027-05-01">May 2027</option>
+                        <option value="2027-06-01">June 2027</option>
+                        <option value="2027-07-01">July 2027</option>
+                        <option value="2027-08-01">August 2027</option>
+                        <option value="2027-09-01">September 2027</option>
+                        <option value="2027-10-01">October 2027</option>
+                        <option value="2027-11-01">November 2027</option>
+                    </select>
+                </div>
+            </div>
+
+            <div class="forecast-notice">
+                <strong>Forecast methodology</strong>
+                <p>
+                    Forecast values are historical calendar-month averages
+                    calculated from CHIRPS data through October 2026.
+                    They represent climatological estimates, not guaranteed
+                    future rainfall.
+                </p>
+            </div>
+
+            <div class="chart-card">
+
+                <div id="forecast-month-summary" class="forecast-month-summary">
+                    <h3>December 2026 Forecast</h3>
+                    <p>Monthly rainfall estimates across Turkana's six sub-counties.</p>
+                </div>
+
+                <div id="forecast-chart" class="chart-container"></div>
+
+            </div>
+
+        </section>
+
+        <!-- DOWNLOAD REPORTS -->
+
+        <section id="reports-section" class="dashboard-section">
+
+            <div class="section-heading">
+                <div>
+                    <h2>Download Rainfall Reports</h2>
+                    <p>Export historical rainfall records and annual analyses as CSV and PDF files</p>
+                </div>
+            </div>
+
+            <div class="kpi-grid">
+
+                <!-- HISTORICAL REPORT -->
+
+                <div class="kpi-card report-card">
+                    <div class="kpi-top">
+                        <span>Historical Rainfall Data</span>
+                        <span class="kpi-icon">◷</span>
+                    </div>
+
+                    <h3>Monthly Records</h3>
+
+                    <p>Download historical monthly rainfall records.</p>
+
+                    <label for="historical-report-subcounty">
+                        Sub-county
+                    </label>
+
+                    <select id="historical-report-subcounty" class="filter-select">
+                        <option value="All">All Sub-counties</option>
+                        <option value="Loima">Loima</option>
+                        <option value="Turkana Central">Turkana Central</option>
+                        <option value="Turkana East">Turkana East</option>
+                        <option value="Turkana North">Turkana North</option>
+                        <option value="Turkana South">Turkana South</option>
+                        <option value="Turkana West">Turkana West</option>
+                    </select>
+
+                    <label for="historical-report-year">
+                        Year (optional)
+                    </label>
+
+                    <input
+                        type="number"
+                        id="historical-report-year"
+                        class="filter-select"
+                        min="1981"
+                        max="2026"
+                        placeholder="All available years"
+                    >
+
+                    <button type="button" id="download-historical-btn">
+                        Download Historical CSV
+                    </button>
+                </div>
+
+                <!-- ANNUAL TREND REPORT -->
+
+                <div class="kpi-card report-card">
+                    <div class="kpi-top">
+                        <span>Annual Rainfall Trend</span>
+                        <span class="kpi-icon">↗</span>
+                    </div>
+
+                    <h3>Sub-county Trend</h3>
+
+                    <p>Download annual rainfall analysis and trend reports for one sub-county.</p>
+
+                    <label for="annual-trend-subcounty">
+                        Select sub-county
+                    </label>
+
+                    <select id="annual-trend-subcounty" class="filter-select">
+                        <option value="Loima">Loima</option>
+                        <option value="Turkana Central">Turkana Central</option>
+                        <option value="Turkana East">Turkana East</option>
+                        <option value="Turkana North">Turkana North</option>
+                        <option value="Turkana South">Turkana South</option>
+                        <option value="Turkana West">Turkana West</option>
+                    </select>
+
+                    <button type="button" id="download-annual-trend-btn">
+                        Download Annual Trend CSV
+                    </button>
+
+                    <button type="button" id="download-annual-trend-pdf-btn">
+                        Download Annual Trend PDF
+                    </button>
+                </div>
+
+                <!-- ANNUAL COMPARISON REPORT -->
+
+                <div class="kpi-card report-card">
+                    <div class="kpi-top">
+                        <span>Annual Comparison</span>
+                        <span class="kpi-icon">▥</span>
+                    </div>
+
+                    <h3>Compare Sub-counties</h3>
+
+                    <p>Download annual rainfall comparisons across all six sub-counties.</p>
+
+                    <label for="annual-comparison-year">
+                        Select year
+                    </label>
+
+                    <input
+                        type="number"
+                        id="annual-comparison-year"
+                        class="filter-select"
+                        min="1981"
+                        max="2026"
+                        value="2025"
+                    >
+
+                    <button type="button" id="download-annual-comparison-btn">
+                        Download Comparison CSV
+                    </button>
+                </div>
+
+            </div>
+
+            <div class="forecast-notice">
+                <strong>Data interpretation</strong>
+                <p>
+                    Annual totals are calculated by summing monthly spatial
+                    mean rainfall estimates. They are not direct rain-gauge
+                    measurements or areal county rainfall totals. Only
+                    complete years with 12 monthly records are included
+                    in annual reports.
+                </p>
+            </div>
+
+        </section>
+
+        <!-- TURKANA CLIMATE ASSISTANT -->
+
+        <section id="assistant-section" class="dashboard-section">
+
+            <div class="section-heading">
+                <div>
+                    <h2>Turkana Climate Assistant</h2>
+                    <p>Ask questions about historical rainfall and future estimates across Turkana County</p>
+                </div>
+
+                <span class="live-status">● AI Assistant</span>
+            </div>
+
+            <div class="assistant-card">
+
+                <div class="assistant-header">
+                    <div class="assistant-avatar">AI</div>
+
+                    <div>
+                        <h3>Climate Intelligence Assistant</h3>
+                        <p>Powered by Qwen AI and verified rainfall data</p>
+                    </div>
+                </div>
+
+                <div class="assistant-welcome">
+                    <h3>How can I help you?</h3>
+
+                    <p>
+                        Ask me about rainfall patterns, historical records
+                        and monthly rainfall forecasts across Turkana.
+                    </p>
+
+                    <div class="assistant-suggestions">
+
+                        <button
+                            type="button"
+                            class="suggestion-btn"
+                            data-question="What is the rainfall forecast for Turkana East in April 2027?">
+                            April 2027 forecast for Turkana East
+                        </button>
+
+                        <button
+                            type="button"
+                            class="suggestion-btn"
+                            data-question="What was the rainfall in Turkana North in April 2025?">
+                            Historical rainfall in Turkana North
+                        </button>
+
+                        <button
+                            type="button"
+                            class="suggestion-btn"
+                            data-question="Explain how seasonal climatology works.">
+                            Explain seasonal climatology
+                        </button>
+
+                    </div>
+                </div>
+
+                <div
+                    id="assistant-messages"
+                    class="assistant-messages"
+                    aria-live="polite">
+                </div>
+
+                <div
+                    id="assistant-loading"
+                    class="assistant-loading"
+                    hidden>
+
+                    <span></span>
+                    <span></span>
+                    <span></span>
+
+                    <small>Analyzing rainfall information...</small>
+
+                </div>
+
+                <form id="assistant-form" class="assistant-input-area">
+
+                    <textarea
+                        id="assistant-question"
+                        placeholder="Ask a question about Turkana rainfall..."
+                        rows="2"
+                        required
+                    ></textarea>
+
+                    <button type="submit" id="assistant-send">
+                        Send
+                    </button>
+
+                </form>
+
+                <p class="assistant-disclaimer">
+                    Responses are based on available rainfall datasets.
+                    Forecasts are estimates, not guarantees. Information
+                    about current pasture, water availability and security
+                    is not currently integrated.
+                </p>
+
+            </div>
+
+        </section>
+
+        <!-- FOOTER -->
+
+        <footer>
+
+            <div>
+                <strong>Turkana Weather Intelligence</strong>
+                <p>Climate data analytics and rainfall intelligence</p>
+            </div>
+
+            <span>Data source: CHIRPS v3.0</span>
+
+        </footer>
+
+    </main>
+
+</div>
+
+<!-- JAVASCRIPT LIBRARIES -->
+
+<script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
+<script src="https://cdn.plot.ly/plotly-2.35.2.min.js"></script>
+
+<!-- EXISTING DASHBOARD JAVASCRIPT -->
+
+<script src="{{ url_for('static', filename='js/app.js') }}"></script>
+<script src="{{ url_for('static', filename='js/assistant.js') }}"></script>
+<script src="{{ url_for('static', filename='js/reports.js') }}"></script>
+
+</body>
+</html>
