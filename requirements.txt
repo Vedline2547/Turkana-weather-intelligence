@@ -22,3 +22,5 @@ urllib3==2.8.0
 # PDF report generation
 reportlab>=4.0,<5.0
 
+gunicorn==23.0.0
+
