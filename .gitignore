@@ -1,1 +1,52 @@
+
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+*.so
+
+# Virtual environments
+venv/
 .venv/
+env/
+
+# IDE and operating system
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# Python testing and cache
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+
+# Environment variables and secrets
+.env
+.env.*
+!.env.example
+
+# Raw CHIRPS satellite raster data
+data/raw/chirps/
+data/raw/chirps_2026/
+data/raw/chirps_usgs_staging/
+
+# Other large raster and temporary data
+*.tif
+*.tiff
+*.nc
+*.grib
+*.grb
+
+# Keep processed data and geographic boundaries
+# Keep forecast CSVs and evaluation summaries
+
+# Logs
+*.log
+
+# Temporary files
+*.tmp
+*.bak
